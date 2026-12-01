@@ -1,9 +1,12 @@
 title: PCP Partner Documentation
 description: Integration guidance for partners using Toniva's Partner Checkout Provider.
-theme: jekyll-theme-cayman
-markdown: kramdown
+remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
+  - jekyll-remote-theme
   - jekyll-relative-links
+search_enabled: true
+heading_anchors: true
+color_scheme: light
 relative_links:
   enabled: true
   collections: true
